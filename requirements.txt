@@ -1,0 +1,2 @@
+matplotlib>=3.5.0
+flet>=0.18.0

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["pyinstaller>=5.0", "setuptools>=45.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pyinstaller]
+onefile = true
+windowed = true
+name = "CuttingOptimizer_2d"
+add-data = [
+    "src/core=core",
+    "src/utils=utils", 
+    "src/visualization=visualization",
+    "results=results"
+]
+hidden-import = [
+    "matplotlib.backends.backend_tkagg",
+    "matplotlib.backends.backend_qt5agg",
+    "src.core",
+    "src.utils",
+    "src.visualization"
+]
